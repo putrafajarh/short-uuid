@@ -32,6 +32,25 @@ ShortUuid::isValid($short);  // true
 
 `shorten()` also accepts `Stringable` objects, such as those from `ramsey/uuid` and `symfony/uid`.
 
+### Laravel
+
+Keep the UUID in the database and use the short ID only in URLs. Nothing to register or publish.
+
+```php
+use App\Models\Order;
+use Illuminate\Support\Facades\Route;
+use Putrafajarh\ShortUuid\ShortUuid;
+
+Route::get('/orders/{short}', function (string $short) {
+    abort_unless(ShortUuid::isValid($short), 404);
+
+    return Order::findOrFail(ShortUuid::restore($short));
+})->name('orders.show');
+
+// Link to it
+route('orders.show', ShortUuid::shorten($order->id));
+```
+
 ### Custom translators
 
 ```php
