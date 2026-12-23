@@ -1,0 +1,266 @@
+[
+    {
+        "alphabet": "123456789abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ",
+        "uuid": "00000000-0000-0000-0000-000000000000",
+        "padded": "1111111111111111111111",
+        "unpadded": "1"
+    },
+    {
+        "alphabet": "123456789abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ",
+        "uuid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+        "padded": "xBuEXKpA6iqZQK5Kf2TnkV",
+        "unpadded": "xBuEXKpA6iqZQK5Kf2TnkV"
+    },
+    {
+        "alphabet": "123456789abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ",
+        "uuid": "00000000-a70c-4ebd-8f2b-540f7e709092",
+        "padded": "1111149Qtz9t69fgN7CpYE",
+        "unpadded": "49Qtz9t69fgN7CpYE"
+    },
+    {
+        "alphabet": "123456789abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ",
+        "uuid": "019ad63f-a385-7c74-b6db-3fae12026b48",
+        "padded": "1cuDCuWGSZmXEMkEsgLYWu",
+        "unpadded": "cuDCuWGSZmXEMkEsgLYWu"
+    },
+    {
+        "alphabet": "123456789abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ",
+        "uuid": "a44521d0-0fb8-4ade-8002-3385545c3318",
+        "padded": "mhvXdrZT4jP5T8vBxuvm75",
+        "unpadded": "mhvXdrZT4jP5T8vBxuvm75"
+    },
+    {
+        "alphabet": "123456789abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ",
+        "uuid": "01a2a474-6acc-701c-82d7-6e2886c45ddc",
+        "padded": "1cHjeMZNYSdaqT6TLenxqY",
+        "unpadded": "cHjeMZNYSdaqT6TLenxqY"
+    },
+    {
+        "alphabet": "123456789abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ",
+        "uuid": "0207fe50-5b76-43a9-99f1-4ff7fe4244c8",
+        "padded": "1fxLPqGV15TdhfJU6z2SMW",
+        "unpadded": "fxLPqGV15TdhfJU6z2SMW"
+    },
+    {
+        "alphabet": "123456789abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ",
+        "uuid": "01a2a474-6acd-7769-bc54-f4837aa79ce5",
+        "padded": "1cHjeMZPeEc2rXewxL6VgB",
+        "unpadded": "cHjeMZPeEc2rXewxL6VgB"
+    },
+    {
+        "alphabet": "123456789abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ",
+        "uuid": "ec866d85-f97f-4b0f-8e03-96d141d0c083",
+        "padded": "vd1Mj31kvNvjmMNN1eLBkr",
+        "unpadded": "vd1Mj31kvNvjmMNN1eLBkr"
+    },
+    {
+        "alphabet": "123456789abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ",
+        "uuid": "01a2a474-6acd-7769-bc54-f484a1cf6ada",
+        "padded": "1cHjeMZPeEc2rXewFiFCRG",
+        "unpadded": "cHjeMZPeEc2rXewFiFCRG"
+    },
+    {
+        "alphabet": "123456789abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ",
+        "uuid": "11f628c9-92c8-43dd-a1ec-a28c950f793f",
+        "padded": "3dDfytSVNta2yaFUArK1Rv",
+        "unpadded": "3dDfytSVNta2yaFUArK1Rv"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!#$%&'()*+-./:<=>?@[]^_`{|}~",
+        "uuid": "00000000-0000-0000-0000-000000000000",
+        "padded": "00000000000000000000",
+        "unpadded": "0"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!#$%&'()*+-./:<=>?@[]^_`{|}~",
+        "uuid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+        "padded": "pha!c=!dXo!<vv_Lgym:",
+        "unpadded": "pha!c=!dXo!<vv_Lgym:"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!#$%&'()*+-./:<=>?@[]^_`{|}~",
+        "uuid": "00000000-a70c-4ebd-8f2b-540f7e709092",
+        "padded": "00000mR@LFKo(7jtccae",
+        "unpadded": "mR@LFKo(7jtccae"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!#$%&'()*+-./:<=>?@[]^_`{|}~",
+        "uuid": "019ad63f-a385-7c74-b6db-3fae12026b48",
+        "padded": "0ej9Ha|}9UAv?:|YB`hO",
+        "unpadded": "ej9Ha|}9UAv?:|YB`hO"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!#$%&'()*+-./:<=>?@[]^_`{|}~",
+        "uuid": "a44521d0-0fb8-4ade-8002-3385545c3318",
+        "padded": "ge(-xuw]Vy?r=V(BFwM$",
+        "unpadded": "ge(-xuw]Vy?r=V(BFwM$"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!#$%&'()*+-./:<=>?@[]^_`{|}~",
+        "uuid": "01a2a474-6acc-701c-82d7-6e2886c45ddc",
+        "padded": "0eHAVb.JN`7GE`J-/op&",
+        "unpadded": "eHAVb.JN`7GE`J-/op&"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!#$%&'()*+-./:<=>?@[]^_`{|}~",
+        "uuid": "0207fe50-5b76-43a9-99f1-4ff7fe4244c8",
+        "padded": "0h}`^5#roGt&}4]k:`f{",
+        "unpadded": "h}`^5#roGt&}4]k:`f{"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!#$%&'()*+-./:<=>?@[]^_`{|}~",
+        "uuid": "01a2a474-6acd-7769-bc54-f4837aa79ce5",
+        "padded": "0eHAVb.N{fW7=22ZKH(N",
+        "unpadded": "eHAVb.N{fW7=22ZKH(N"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!#$%&'()*+-./:<=>?@[]^_`{|}~",
+        "uuid": "ec866d85-f97f-4b0f-8e03-96d141d0c083",
+        "padded": "noWM!0uOHcI:d*o'|M1x",
+        "unpadded": "noWM!0uOHcI:d*o'|M1x"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!#$%&'()*+-./:<=>?@[]^_`{|}~",
+        "uuid": "01a2a474-6acd-7769-bc54-f484a1cf6ada",
+        "padded": "0eHAVb.N{fW7=23K~h?8",
+        "unpadded": "eHAVb.N{fW7=23K~h?8"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!#$%&'()*+-./:<=>?@[]^_`{|}~",
+        "uuid": "11f628c9-92c8-43dd-a1ec-a28c950f793f",
+        "padded": "1)5|O{b4Bb[<L0hWee@T",
+        "unpadded": "1)5|O{b4Bb[<L0hWee@T"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyz",
+        "uuid": "00000000-0000-0000-0000-000000000000",
+        "padded": "0000000000000000000000000",
+        "unpadded": "0"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyz",
+        "uuid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+        "padded": "f5lxx1zz5pnorynqglhzmsp33",
+        "unpadded": "f5lxx1zz5pnorynqglhzmsp33"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyz",
+        "uuid": "00000000-a70c-4ebd-8f2b-540f7e709092",
+        "padded": "00000050fxceyhotq8u10pcpe",
+        "unpadded": "50fxceyhotq8u10pcpe"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyz",
+        "uuid": "019ad63f-a385-7c74-b6db-3fae12026b48",
+        "padded": "03f4s6hrgezdw4v29945gueyw",
+        "unpadded": "3f4s6hrgezdw4v29945gueyw"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyz",
+        "uuid": "a44521d0-0fb8-4ade-8002-3385545c3318",
+        "padded": "9q3u79e9eqpf6rau9f677iivs",
+        "unpadded": "9q3u79e9eqpf6rau9f677iivs"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyz",
+        "uuid": "01a2a474-6acc-701c-82d7-6e2886c45ddc",
+        "padded": "03hh01mirckd9yw1pp57v3ysc",
+        "unpadded": "3hh01mirckd9yw1pp57v3ysc"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyz",
+        "uuid": "0207fe50-5b76-43a9-99f1-4ff7fe4244c8",
+        "padded": "04bujitkf7n66ukvbbg4ognuw",
+        "unpadded": "4bujitkf7n66ukvbbg4ognuw"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyz",
+        "uuid": "01a2a474-6acd-7769-bc54-f4837aa79ce5",
+        "padded": "03hh01miri6uhpsp2dtj28lid",
+        "unpadded": "3hh01miri6uhpsp2dtj28lid"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyz",
+        "uuid": "ec866d85-f97f-4b0f-8e03-96d141d0c083",
+        "padded": "e03pdtgdt63shj0s7t77r6glf",
+        "unpadded": "e03pdtgdt63shj0s7t77r6glf"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyz",
+        "uuid": "01a2a474-6acd-7769-bc54-f484a1cf6ada",
+        "padded": "03hh01miri6uhpsp2dvsygq8q",
+        "unpadded": "3hh01miri6uhpsp2dvsygq8q"
+    },
+    {
+        "alphabet": "0123456789abcdefghijklmnopqrstuvwxyz",
+        "uuid": "11f628c9-92c8-43dd-a1ec-a28c950f793f",
+        "padded": "12a4hlgkhrheo16fdd0c4wc3j",
+        "unpadded": "12a4hlgkhrheo16fdd0c4wc3j"
+    },
+    {
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567",
+        "uuid": "00000000-0000-0000-0000-000000000000",
+        "padded": "AAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "unpadded": "A"
+    },
+    {
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567",
+        "uuid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+        "padded": "H7777777777777777777777777",
+        "unpadded": "H7777777777777777777777777"
+    },
+    {
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567",
+        "uuid": "00000000-a70c-4ebd-8f2b-540f7e709092",
+        "padded": "AAAAAABJYMJ26Y6K2UB57HBEES",
+        "unpadded": "BJYMJ26Y6K2UB57HBEES"
+    },
+    {
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567",
+        "uuid": "019ad63f-a385-7c74-b6db-3fae12026b48",
+        "padded": "ABTLLD7I4FPR2LNWZ7VYJAE22I",
+        "unpadded": "BTLLD7I4FPR2LNWZ7VYJAE22I"
+    },
+    {
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567",
+        "uuid": "a44521d0-0fb8-4ade-8002-3385545c3318",
+        "padded": "FEIUQ5AD5YJLPIAARTQVKFYMYY",
+        "unpadded": "FEIUQ5AD5YJLPIAARTQVKFYMYY"
+    },
+    {
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567",
+        "uuid": "01a2a474-6acc-701c-82d7-6e2886c45ddc",
+        "padded": "ABUKSHI2WMOAOIFV3OFCDMIXO4",
+        "unpadded": "BUKSHI2WMOAOIFV3OFCDMIXO4"
+    },
+    {
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567",
+        "uuid": "0207fe50-5b76-43a9-99f1-4ff7fe4244c8",
+        "padded": "ACA77FAW3WIOUZT4KP677EERGI",
+        "unpadded": "CA77FAW3WIOUZT4KP677EERGI"
+    },
+    {
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567",
+        "uuid": "01a2a474-6acd-7769-bc54-f4837aa79ce5",
+        "padded": "ABUKSHI2WNO5U3YVHUQN5KPHHF",
+        "unpadded": "BUKSHI2WNO5U3YVHUQN5KPHHF"
+    },
+    {
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567",
+        "uuid": "ec866d85-f97f-4b0f-8e03-96d141d0c083",
+        "padded": "HMQZWYL6L7JMHY4A4W2FA5BQED",
+        "unpadded": "HMQZWYL6L7JMHY4A4W2FA5BQED"
+    },
+    {
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567",
+        "uuid": "01a2a474-6acd-7769-bc54-f484a1cf6ada",
+        "padded": "ABUKSHI2WNO5U3YVHUQSQ462W2",
+        "unpadded": "BUKSHI2WNO5U3YVHUQSQ462W2"
+    },
+    {
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567",
+        "uuid": "11f628c9-92c8-43dd-a1ec-a28c950f793f",
+        "padded": "AR6YUMTEWIIPO2D3FCRSKQ66J7",
+        "unpadded": "R6YUMTEWIIPO2D3FCRSKQ66J7"
+    }
+]

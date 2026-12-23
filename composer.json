@@ -1,0 +1,42 @@
+{
+    "name": "putrafajarh/short-uuid",
+    "description": "Shorten standard UUIDs (v7, v4, ...) into compact strings and restore them losslessly. Compatible with the short-uuid npm package.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "uuid",
+        "uuidv7",
+        "short-uuid",
+        "base58",
+        "guid"
+    ],
+    "authors": [
+        {
+            "name": "Putra Fajar H"
+        }
+    ],
+    "require": {
+        "php-64bit": "^8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5 || ^12.0 || ^13.0",
+        "phpstan/phpstan": "^2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Putrafajarh\\ShortUuid\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Putrafajarh\\ShortUuid\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
